@@ -1,0 +1,11 @@
+order_id,customer_name,product_name,category,price,quantity,total_amount,order_date
+1001,Kashish,Laptop,Electronics,57000.00,1,57000.00,2026-01-05
+1006,Kashish,Shoes,Fashion,2500.00,2,5000.00,2026-02-01
+1002,Rishabh,Shoes,Fashion,2500.00,3,7500.00,2026-01-06
+1007,Rishabh,Laptop,Electronics,57000.00,1,57000.00,2026-02-05
+1003,Saloni,Football,Sports,1100.00,5,5500.00,2026-01-07
+1008,Saloni,Book,Education,410.00,1,410.00,2026-02-07
+1004,Tanishq,Book,Education,410.00,2,820.00,2026-01-10
+1009,Tanishq,Football,Sports,1100.00,10,11000.00,2026-02-10
+1005,Utkarsh,Mobile,Electronics,18000.00,1,18000.00,2026-01-12
+1010,Utkarsh,Shoes,Fashion,2500.00,4,10000.00,2026-02-12
